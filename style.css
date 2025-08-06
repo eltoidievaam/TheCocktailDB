@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cocktail {
+    background-color: #58151c;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.buttons {
+    gap: 20px;
+    font-weight: 800;
+}
+
+.home {
+    background-color: #dc3545;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 50px;
+    border-radius: 6px;
+    margin-top: 10px;
+
+}
+
+.api {
+    width: 100px;
+    height: 50px;
+    color: white;
+    background-color: #58151c;
+    border: none;
+}
+
+.api:hover {
+    background-color: #dc3545;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 50px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.search {
+    background-color: white;
+    color: gray;
+    border: none;
+    padding: 5px 30px;
+}
+
+span {
+    color: #d63384;
+}
+
+h1 {
+    color: white;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+h5 {
+    color: white;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    margin-top: 40px;
+}
+
+.buttons2 {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.free {
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 80px;
+    height: 40px;
+}
+
+.go {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    width: 110px;
+    height: 40px;
+}
+
+.images1 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: -230px;
+}
+
+.styled-line {
+    border: none;
+    height: 3px;
+    background-color: white;
+    width: 100%;
+    margin: 40px auto;
+    border-radius: 5px;
+    
+}
+
+.search2 {
+    background-color: white;
+    color: gray;
+    border: none;
+    display: flex;
+    justify-content: center;
+    font-weight: 500;
+    border-radius: 6px;
+    margin-left: 700px;
+    width: 200px;
+    height: 40px;
+    padding: 5px;
+
+}
